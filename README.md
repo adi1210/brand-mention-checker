@@ -1,27 +1,63 @@
-# BrandChecker
+Gemini Brand Mention Checker
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.20.
+A full-stack application that checks whether a given brand name is mentioned by Google Gemini (via the Gemini API), including the position of the mention.
+Built using Angular (frontend) and Node.js + Express (backend).
 
-## Development server
+This project meets all task requirements:
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+✔ Angular frontend hosted on Vercel
+✔ Node.js backend hosted on Render/Railway
+✔ One-page application
+✔ Displays results in a clean table
+✔ CSV download
+✔ Uses Gemini model (with fixed model + temperature)
+✔ Fuzzy matching
+✔ Catches errors and shows fallback result
+✔ API key stored securely on server
 
-## Code scaffolding
+Live Demo:-
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+🔗 Frontend: https://brand-mention-checker.vercel.app/
+🔗 Backend: https://brand-checker-node.onrender.com
 
-## Build
+📁 Project Structure:-
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+brand-mention-checker/
+│
+├── frontend/          → Angular UI (Vercel)
+│     └── src/
+│
+└── backend/           → Node.js + Express API (Render)
+      ├── server.js
+      └── package.json
 
-## Running unit tests
+Frontend (Angular)
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Features:
+One-page form
+Enter prompt + brand name
+Submit button
+Material UI components (clean and modern style)
+Result table showing:
+  Prompt
+  Mentioned (Yes/No)
+  Position
+CSV Download
+Snackbar error notifications
+Loading spinner
+API URL configured using environments files
 
-## Running end-to-end tests
+Install Dependencies:-
+cd brand-mention-checker
+npm install
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+ng serve
 
-## Further help
+App Runs At:-
+http://localhost:4200
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Build for Production:-
+ng build --configuration production
+
+The built files are generated in:
+dist/<your-app-name>/browser
